@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajat13singh/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/rajat13singh/LeetCode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/rajat13singh/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/rajat13singh/LeetCode/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/rajat13singh/LeetCode/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajat13singh/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -32,11 +33,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/rajat13singh/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/rajat13singh/LeetCode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/rajat13singh/LeetCode/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/rajat13singh/LeetCode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajat13singh/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rajat13singh/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/rajat13singh/LeetCode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/rajat13singh/LeetCode/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajat13singh/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0905-sort-array-by-parity](https://github.com/rajat13singh/LeetCode/tree/master/0905-sort-array-by-parity) |
@@ -54,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/rajat13singh/LeetCode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rajat13singh/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -62,9 +66,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/rajat13singh/LeetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/rajat13singh/LeetCode/tree/master/0704-binary-search) |
 ## String
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/rajat13singh/LeetCode/tree/master/0344-reverse-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/rajat13singh/LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
