@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajat13singh/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/rajat13singh/LeetCode/tree/master/0035-search-insert-position) |
+| [0075-sort-colors](https://github.com/rajat13singh/LeetCode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/rajat13singh/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/rajat13singh/LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/rajat13singh/LeetCode/tree/master/0283-move-zeroes) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajat13singh/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/rajat13singh/LeetCode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/rajat13singh/LeetCode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/rajat13singh/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/rajat13singh/LeetCode/tree/master/0344-reverse-string) |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/rajat13singh/LeetCode/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/rajat13singh/LeetCode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/rajat13singh/LeetCode/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajat13singh/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -101,5 +104,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/rajat13singh/LeetCode/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/rajat13singh/LeetCode/tree/master/1051-height-checker) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rajat13singh/LeetCode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
