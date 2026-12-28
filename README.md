@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/rajat13singh/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/rajat13singh/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rajat13singh/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2418-sort-the-people](https://github.com/rajat13singh/LeetCode/tree/master/2418-sort-the-people) |
 | [2974-minimum-number-game](https://github.com/rajat13singh/LeetCode/tree/master/2974-minimum-number-game) |
 ## Two Pointers
 |  |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rajat13singh/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajat13singh/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rajat13singh/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2418-sort-the-people](https://github.com/rajat13singh/LeetCode/tree/master/2418-sort-the-people) |
 | [2974-minimum-number-game](https://github.com/rajat13singh/LeetCode/tree/master/2974-minimum-number-game) |
 ## Simulation
 |  |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/rajat13singh/LeetCode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rajat13singh/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2418-sort-the-people](https://github.com/rajat13singh/LeetCode/tree/master/2418-sort-the-people) |
 ## Counting Sort
 |  |
 | ------- |
@@ -85,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/rajat13singh/LeetCode/tree/master/0344-reverse-string) |
+| [2418-sort-the-people](https://github.com/rajat13singh/LeetCode/tree/master/2418-sort-the-people) |
 ## Bit Manipulation
 |  |
 | ------- |
