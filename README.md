@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/rajat13singh/LeetCode/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/rajat13singh/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/rajat13singh/LeetCode/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/rajat13singh/LeetCode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajat13singh/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rajat13singh/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/rajat13singh/LeetCode/tree/master/2235-add-two-integers) |
@@ -111,4 +112,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/rajat13singh/LeetCode/tree/master/0075-sort-colors) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rajat13singh/LeetCode/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rajat13singh/LeetCode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/rajat13singh/LeetCode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
